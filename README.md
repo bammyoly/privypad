@@ -92,8 +92,6 @@ Contracts are written to support:
 * **Zama FHE Relayer SDK** – encrypted inputs
 * **IPFS** – decentralized media storage
 
-The frontend is fully client-side and deployable on **Vercel**.
-
 ---
 
 ##  Getting Started (Frontend)

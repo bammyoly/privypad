@@ -1,4 +1,4 @@
-# 🛡️ PrivyPad
+# PrivyPad
 
 **PrivyPad** is a **confidential contest arena** that allows users to host and participate in private, trustless competitions where votes are **encrypted**, results are **verifiable**, and rewards are distributed **on-chain**—without exposing individual voting choices.
 
@@ -6,14 +6,14 @@ Built on Ethereum Sepolia with **Zama FHE (Fully Homomorphic Encryption)**, Priv
 
 ---
 
-## ✨ Key Features
+##  Key Features
 
-* 🔐 **Confidential Voting**
+*  **Confidential Voting**
 
   * Votes are encrypted using Zama’s FHE technology.
   * Individual voting choices are never revealed on-chain.
 
-* 🏟️ **Contest-Based Arena**
+*  **Contest-Based Arena**
 
   * Hosts create contests with:
 
@@ -22,24 +22,24 @@ Built on Ethereum Sepolia with **Zama FHE (Fully Homomorphic Encryption)**, Priv
     * ETH reward pool
   * Participants submit entries (e.g. memes, media, content).
 
-* 🗳️ **One-Person-One-Vote**
+*  **One-Person-One-Vote**
 
   * Each wallet can vote once per contest.
   * Voting is enforced at the smart contract level.
 
-* 🧮 **Encrypted Tally & Controlled Reveal**
+*  **Encrypted Tally & Controlled Reveal**
 
   * Vote counts remain encrypted during voting.
   * After voting ends, the host decrypts the final tally.
   * The winning entry is determined transparently.
 
-* 💰 **Automatic Reward Distribution**
+*  **Automatic Reward Distribution**
 
   * ETH rewards are escrowed in the contract.
   * Winner is paid automatically after finalization.
   * Refunds are possible if no entries are submitted.
 
-* 🌐 **Frontend-Only dApp**
+*  **Frontend-Only dApp**
 
   * No centralized backend.
   * Wallet-based interactions using Wagmi, Viem, and RainbowKit.
@@ -47,7 +47,7 @@ Built on Ethereum Sepolia with **Zama FHE (Fully Homomorphic Encryption)**, Priv
 
 ---
 
-## 🧱 Architecture Overview
+##  Architecture Overview
 
 ```
 ├── contracts/        # Solidity smart contracts (Hardhat)
@@ -84,7 +84,7 @@ Contracts are written to support:
 
 ---
 
-## 🖥️ Frontend Stack
+##  Frontend Stack
 
 * **React + Vite**
 * **Wagmi / Viem / RainbowKit** – wallet & blockchain interactions
@@ -96,7 +96,7 @@ The frontend is fully client-side and deployable on **Vercel**.
 
 ---
 
-## 🚀 Getting Started (Frontend)
+##  Getting Started (Frontend)
 
 ### 1. Install dependencies
 
@@ -135,7 +135,7 @@ npm run build
 
 ---
 
-## 🔐 Privacy Model
+##  Privacy Model
 
 PrivyPad uses **Fully Homomorphic Encryption (FHE)** to ensure:
 
@@ -148,7 +148,7 @@ This enables **privacy-preserving governance and competitions** without sacrific
 
 ---
 
-## 🧭 Roadmap
+##  Roadmap
 
 * Full migration to `fhevmjs` for encryption
 * Multiple contest categories
@@ -158,7 +158,7 @@ This enables **privacy-preserving governance and competitions** without sacrific
 
 ---
 
-## ⚠️ Disclaimer
+##  Disclaimer
 
 This project is currently deployed on **testnet** and is intended for experimentation, demos, and hackathon use.
 Do not use in production environments with real funds without a full security audit.
